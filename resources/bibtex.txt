@@ -1,0 +1,8 @@
+@InProceedings{Zhao_2025_ICCV,
+    author    = {Zhao, Shizhen and Liu, Jiahui and Wen, Xin and Tan, Haoru and Qi, Xiaojuan},
+    title     = {Equipping Vision Foundation Model with Mixture of Experts for Out-of-Distribution Detection},
+    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+    month     = {October},
+    year      = {2025},
+    pages     = {1751-1761}
+}
